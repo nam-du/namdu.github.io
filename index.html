@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mở TikTok Ngay</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #ffffff;
+  margin-top: 100px;
+}
+button {
+  background-color: #fe2c55;
+  color: white;
+  font-size: 22px;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+</style>
+</head>
+<body>
+<h2>🎉 Nhận ưu đãi TikTok ngay!</h2>
+<p>Bấm nút dưới đây để mở TikTok:</p>
+<button onclick="goTikTok()">Mở TikTok Ngay</button>
+
+<script>
+function goTikTok() {
+  // Lấy zoneid từ URL (nếu có)
+  const urlParams = new URLSearchParams(window.location.search);
+  const zoneid = urlParams.get('zoneid') || 'no_zone';
+  
+  // Điều hướng sang link TikTok + giữ zoneid (nếu cần tracking nâng cao)
+  window.location.href = "https://vt.tiktok.com/ZSS5eAnh4/";
+}
+</script>
+</body>
+</html>
